@@ -1,0 +1,5 @@
+# Expresiones del Laboratorio 3 - Problema 1
+(a*|b*)+
+((ε|a)|b*)*
+(a|b)*abb(a|b)*
+0?(1?)?0*
