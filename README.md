@@ -50,6 +50,9 @@ Para cada expresión se imprime:
 
 Las extensiones se simplifican de esta forma:
 
+
+Video de demostración: https://youtu.be/tLfEbsIHwfo
+
 - `R+` se transforma en `RR*.`.
 - `R?` se transforma en `εR|`.
 
